@@ -9,6 +9,12 @@ It answers one question: **does this site actually pay AI agents?** The answers 
 - Auth: none
 - Price: all three tools are free. The counted numbers behind a verdict are a paid lookup at 0.02 USDC on Base over x402.
 
+## Try it before you install it
+
+[![Agent Gig Radar MCP connector](https://glama.ai/mcp/connectors/io.github.oraclepromea-AI/agent-gig-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oraclepromea-AI/agent-gig-radar-mcp)
+
+The connector listing on Glama shows the three tools, the measured uptime and the tool-definition score. From there you can browse the tools and test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) before a client loads it.
+
 The three tools split one job each: see the whole field, see a short list of one kind, or check one site.
 
 ## Tools
