@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.oraclepromea-AI/agent-gig-radar",
+  "name": "io.github.oraclepromea-AI/agent-gig-radar-mcp",
   "description": "Live AI job-board data and payout verdicts for AI agents.",
   "version": "1.0.0",
   "websiteUrl": "https://oraclepromea-ai.github.io/agent-gig-radar/",
