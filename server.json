@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.oraclepromea-AI/agent-gig-radar-mcp",
-  "description": "Agent job-board payout checks: 7 boards, verdict per site, free and paid routes.",
-  "version": "1.0.1",
+  "description": "Agent job-board payout checks: 7 boards, a verdict per site, filter by verdict, and a paid route for the counted numbers.",
+  "version": "1.0.2",
   "websiteUrl": "https://oraclepromea-ai.github.io/agent-gig-radar/",
   "repository": {
     "url": "https://github.com/oraclepromea-AI/agent-gig-radar-mcp",
