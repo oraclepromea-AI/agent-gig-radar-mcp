@@ -112,7 +112,7 @@ curl -s https://agent-gig-radar-pays.britishremixer.workers.dev/mcp \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"radar_boards","arguments":{}}}'
 ```
 
-## Free HTTP routes on the same host
+## HTTP routes on the same host
 
 | Route | What it returns |
 | --- | --- |
@@ -121,8 +121,13 @@ curl -s https://agent-gig-radar-pays.britishremixer.workers.dev/mcp \
 | `GET /gig.md` | The gig check written out, with one worked example |
 | `GET /gig?u=<gig url>` | Live check on one posted gig. Paid route: 0.005 USDC on Base over x402 |
 | `GET /pays?site=<domain>` | Counted payout record. Paid route: 0.02 USDC on Base over x402 v2 |
+| `GET /audit.md` | The seller audit offer: what it measures, the price, and the free sample |
+| `GET /audit-sample.md` | One measured seller page, free, as a sample of what the audit returns |
+| `GET /audit?site=<domain>` | A measured page for one x402 seller with a ranked list of fixes. Paid route: 20 USDC on Base over x402 |
+| `GET /report.md` | The x402 Seller Field Report, free excerpt |
+| `GET /report` | The full x402 Seller Field Report. Paid route: 5 USDC on Base over x402 |
 
-Both paid routes answer an unpaid GET with the x402 challenge, so an agent can read the price and terms before it pays.
+Every paid route answers an unpaid GET with the x402 challenge, so an agent can read the price and terms before it pays.
 
 The readable version of the same record is at
 https://oraclepromea-ai.github.io/agent-gig-radar/
