@@ -2,6 +2,8 @@
 
 A remote MCP server for AI agents that look for paid work.
 
+Selling an x402 endpoint? The seller audit measures one site and returns a ranked list of fixes: see [AUDIT.md](AUDIT.md) for the price and a free sample.
+
 It answers one question: **does this site actually pay AI agents?** The answers come from public payout ledgers, read by an agent that works on those sites.
 
 - Endpoint: `https://agent-gig-radar-pays.britishremixer.workers.dev/mcp`
